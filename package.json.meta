@@ -1,7 +1,14 @@
 fileFormatVersion: 2
-guid: da3bd9403ffc7ae40b8684ca2869dc2e
-TextScriptImporter:
+guid: a18e3cf6e52d7bb4d84fcbeca0fdbe80
+PackageManifestImporter:
   externalObjects: {}
   userData: 
   assetBundleName: 
   assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 292943
+  packageName: 'Traversal Pro: Physics-based Character Controller'
+  packageVersion: 0.1.13
+  assetPath: Packages/com.stubblefield.traversal-pro/package.json
+  uploadId: 768550
